@@ -45,7 +45,7 @@
     <div class="header">
         <a href="index.html" style="display:inline-block; margin-bottom:12px; color:#d4af37; font-weight:600; text-decoration:none;">&larr; Back to Redeemed Time Home</a>
         <h1>Privacy Policy for Redeemed Time</h1>
-        <p><strong>Effective Date:</strong> December 9, 2026 &bull; <span class="badge">Version 2.9</span> &bull; Last updated Dec 9, 2026 at 6:57 PM CST</p>
+        <p><strong>Effective Date:</strong> December 10, 2026 &bull; <span class="badge">Version 2.10</span> &bull; Last updated Dec 10, 2026 at 4:32 PM CST</p>
     </div>
 
     <p>Thank you for using <strong>Redeemed Time</strong> ("the App", "we", "our", or "us"). We are committed to protecting your privacy and treating your attention, data, and spiritual journey with the highest level of respect and integrity. This Privacy Policy outlines how our app handles device data, permissions, and user information.</p>
@@ -70,6 +70,7 @@
     <p><strong>Purpose & Justification:</strong> Redeemed Time uses the Android Accessibility Service API solely to provide its core digital wellbeing and distraction-blocking features ("The Swap Interceptor", "Purity Shield", and "Social App Guard"):</p>
     <ul>
         <li>It inspects the foreground package name to detect when a user-selected distraction app (e.g., social media or video streaming) is launched, prompting the user with a sacred pause, prayer, or Berean Standard Bible Scripture before the app unlocks.</li>
+        <li>If you turn on <em>Morning Verse</em> (off by default), it uses the same foreground package name to pause every app except essentials (phone, messages, Bible apps, Redeemed Time, the home screen and system screens) each morning from the time you choose, until you type or read aloud that day&rsquo;s verse. No screen content is read for this.</li>
         <li>In supported web browsers it checks, on your device and in real time, the address bar, your searches and the words on the page, solely to detect explicit adult sites and lust-triggering searches, then displays the "Flee Temptation" screen. For a known adult site (or a clearly explicit search or web address) it also takes the page away: it goes back in that tab and opens a quiet page on our website (redeemedtime.com/refuge) in the same browser.</li>
         <li>In the social media applications the user keeps guarded (Reddit and X are guarded by default once the shield is turned on; the user can add or remove apps, or turn this guard off, in the Shield tab), it checks search queries, community titles (e.g., r/...), and hashtags locally on-device to prevent bypassing the web shield. If explicit content is detected, Redeemed Time presses Back in that app until it leaves the screen (closing the search) and then shows the "Flee Temptation" screen. Android does not let one app close another, so the app may keep running in the background, but nothing from it stays on screen.</li>
         <li>It recognizes when Redeemed Time&rsquo;s own App Info page, its Accessibility switch, or an uninstall prompt for Redeemed Time is on screen, so it can show a pause before the app is stopped or removed (Tamper Protection).</li>
@@ -90,6 +91,9 @@
     <h3>E. Manual Messaging Intent</h3>
     <p>When you choose to manually contact a partner, the App initiates an Intent (`ACTION_SENDTO`) directing your phone's default messaging application to compose a pre-formatted message. Messages are never sent without your direct action.</p>
 
+    <h3 id="microphone">F. Microphone (RECORD_AUDIO): Morning Verse &ldquo;Read it aloud&rdquo; only</h3>
+    <p>The App asks for the microphone only if you turn on <em>Read it aloud</em> for Morning Verse. It listens only after you tap the microphone on the Morning Verse screen, and only until you finish reading or it stops hearing you. The sound goes straight from the microphone to Speech Services by Google, the speech engine built into your phone (the same one its keyboard microphone uses). The App uses it only when it confirms that offline English is downloaded on your phone, and asks it to recognize speech offline only, so it turns the sound into words on your phone; without offline English, the App doesn&rsquo;t listen and you type the verse instead. Those words are only compared with the verse on screen. The sound passes through the App&rsquo;s memory for a moment (about half a second is kept so no words are lost when recognition restarts at a pause) and is then discarded. Your voice and the words heard are never saved to your phone or sent to us or anyone else. You can turn it off at any time in Settings, or remove the microphone permission in Android Settings, and type the verse instead.</p>
+
     <h2>3. Third-Party Services and Analytics</h2>
     <p>The App does not use advertising, analytics or crash-reporting services. Partner alert emails are sent through our alert service on Amazon Web Services (Amazon SES), solely to deliver the alerts described above.</p>
 
@@ -108,7 +112,7 @@
 
     <footer style="margin-top: 40px; padding-top: 16px; border-top: 1px solid #e0dacf; font-size: 0.9rem; color: #64748b;">
         <p>&copy; 2026 Redeemed Time. All rights reserved. &bull; <a href="privacy.html" style="color:#b8860b;">Privacy Policy</a> &bull; <a href="terms.html" style="color:#b8860b;">Terms of Service</a></p>
-        <p>Privacy Policy version 2.9 &bull; Last updated Dec 9, 2026 at 6:57 PM CST</p>
+        <p>Privacy Policy version 2.10 &bull; Last updated Dec 10, 2026 at 4:32 PM CST</p>
     </footer>
 
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ee308a269ea49819290a1e232ee87f7"}'></script><!-- End Cloudflare Web Analytics -->
